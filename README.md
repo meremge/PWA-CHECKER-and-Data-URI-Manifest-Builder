@@ -1,0 +1,1 @@
+# PWA-CHECKER-and-Data-URI-Manifest-Builder
